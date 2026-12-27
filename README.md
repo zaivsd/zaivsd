@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hello! I'm zai-
 
-<!--
-**zaivsd/zaivsd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<table>
+    <tr>
+        <td>
+            <img src="attachments/spinning_z.gif" width="200">
+        </td>
+        <td valign="top">
+            <h2>About me</h2>
+            <ul>
+                <li>Interested in programming and everything regarding computers.</li>
+                <li>Linux and open-source enthusiast, hate evil companies.</li>
+                <li>Actively working on personal projects.</li>
+            </ul>
+        </td>
+    </tr>
+</table>
 
-Here are some ideas to get you started:
+## My projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**TermGL** — A graphics library that uses terminal characters as pixels. Got inspiration from [donut.c](https://www.a1k0n.net/2006/09/15/obfuscated-c-donut.html).
+
+**minecraft_calculator** — A 16-bit calculator inside of Minecraft with logic gates implemented with pistons as transistors.
+
+
+<img src="attachments/add_sub_unit.png" width="400">
+
+16-bit addition/subtraction circuit
